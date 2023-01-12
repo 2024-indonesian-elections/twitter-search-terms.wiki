@@ -56,3 +56,50 @@ The following search terms are used to collect data from Twitter for our researc
 | `ridwan kamil` / `rk` / `emil` / `kang emil` | An Indonesian architect and politician who serves as the 15th Governor of West Java |
 | `sandiaga salahuddin uno` / `sandiaga uno` / `sandiaga` | An Indonesian businessman, investor and politician who serves as the 13th Minister of Tourism and Creative Economy |
 
+### Group #4 - Political Parties
+- `In Parliament` means the party is currently a member of DPR, the House of Representatives
+- `Non Parliament` means the party did not get a seat in DPR from the result of the 2019 General Elections
+- `New Party` means a newly established party that is registering for the 2024 General Elections
+
+| Search Term | Status | Description |
+| --- | --- | --- | 
+| `partai demokrasi indonesia perjuangan` / `pdip` | In Parliament |  |
+| `partai golongan karya` / `golkar` | In Parliament |  |
+| `partai gerakan indonesia raya` / `gerindra` | In Parliament |  |
+| `partai nasional demokrat` / `nasdem` | In Parliament |  |
+| `partai kebangkitan bangsa` / `pkb` | In Parliament |  |
+| `partai demokrat` / `demokrat` | In Parliament |  |
+| `partai keadilan sejahtera` / `pks` | In Parliament |  |
+| `partai amanat rakyat` / `pan` | In Parliament |  |
+| `partai persatuan pembangunan` / `ppp` | In Parliament |  |
+| `partai persatuan indonesia` / `perindo` | Non Parliament |  |
+| `partai berkarya` | Non Parliament |  |
+| `partai solidaritas indonesia` / `psi` | Non Parliament |  |
+| `partai hati nurani rakyat` / `hanura` | Non Parliament |  |
+| `partai bulan bintang` / `pbb` | Non Parliament |  |
+| `partai garuda` | Non Parliament |  |
+| `partai keadilan dan persatuan` / `pkp` | Non Parliament |  |
+| `partai kebangkitan nusantara` / `pkn` | New Party | |
+| `partai gelora` | New Party |  |
+| `partai buruh` | New Party |  |
+| `partai ummat` | New Party |  |
+| `partai republik` | New Party |  |
+| `partai rakyat adil makmur` / `prima` | New Party |  |
+| `partai republiku indonesia` | New Party |  |
+| `partai swara rakyat indonesia` | New Party |  |
+| `partai republik satu` | New Party |  |
+| `partai reformasi` | New Party |  |
+| `partai negeri daulat indonesia` / `pandai` | New Party |  |
+| `partai demokrasi rakyat indonesia` / `pdri` |New Party  |  |
+| `partai kedaulatan rakyat` | New Party |  |
+| `partai indonesia bangkit bersatu` | New Party |  |
+| `partai pelita` | New Party |  |
+| `partai kongres` | New Party |  |
+| `partai karya republik` / `pakar` | New Party |  |
+| `partai bhinneka indonesia` | New Party |  |
+| `partai pandu bangsa` | New Party |  |
+| `partai perkasa` | New Party |  |
+| `partai masyumi` | New Party |  |
+| `partai damai kasih bangsa` | New Party |  |
+| `partai pemersatu bangsa` | New Party |  |
+| `partai kedaulatan` | New Party |  |

@@ -20,14 +20,25 @@ The following search terms are used to collect data from Twitter for our researc
 ### Group #2 - Election Hashtags
 | Search Term | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `#pemilu2024` | The 2024 General Elections hashtag (see the meaning of `pemilu` in Group #1) |
+| `#pemiluserentak2024` | Another 2024 General Elections hashtag in which the _pemilu serentak_ term means `simultaneous general elections` |
+| `#jangangolput` | A hashtag used to persuade people to be a part of the `golput` or the `white group` which is a group of people who choose to not vote |
+| `#golputnextpemilu` | A hashtag that indicates the person would likely not vote in the next elections. |
+| `#pengawaspemilu` | A hashtag that literally means the general election supervisor or, more appropriately, observer |
+| `#kawalpemilu` | A hashtag that persuades people to guard/monitor the general election process to avoid violations or fraud |
+| `#golput` | A hashtag that refers to a group of people who chooses to not give their vote in the elections and also used to refer oneself as being part of that group |
+| `#koalisiparpolnonparlemen` | A hashtag that means `non-parliamentary coalition of political parties` |
+| `#tolakpenundaanpemilu` | A hashtag used to show a person's stance to reject the election delay propaganda |
+| `#2024gantian` | A hashtag made viral by Hendri Satrio, the founder of a survey institute called KedaiKOPI, to highlight the limitation of ruling power as part of democracy, and it is used to deny the election delay and president's term extension.  The word `gantian` can be translated as `taking turn` that is the 2024 Indonesian president should another person instead of extending the current one |
+| `#koalisi` | A hashtag that means coalition (political party coalition) |
+| `#penundaanpemilu` | A hashtag used to refer to the election delay propaganda |
+| `#tigaperiode` | A hashtag used to refer to the president's term extension into third term propaganda |
+| `#menundapemilu` | Another hashtag used to refer to the election delay propaganda |
+| `#perpanjangankuasa` | A hashtag used to refer to the extension of ruling power which is related to the term extension propaganda |
+
+### Group #3 - Political Figures
+| Search Term | Description |
+| --- | --- |
 | `` |  |
 | `` |  |
 | `` |  |

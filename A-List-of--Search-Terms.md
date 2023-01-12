@@ -39,11 +39,21 @@ The following search terms are used to collect data from Twitter for our researc
 ### Group #3 - Political Figures
 | Search Term | Description |
 | --- | --- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `agus harimurti yudhoyono` / `ahy` | An Indonesian politician and a former army major who is the leader of the Democratic Party preceded by his father Susilo Bambang Yudhoyono, the 6th President of Indonesia |
+| `airlangga hartarto` | An Indonesian businessman, politician and the leader of the Partai Golongan Rakyat (Golkar), Group of Functionaries Party, who serves as the 17th Coordinating Minister for Economic Affairs |
+| `andika perkasa` | An Indonesian general who serves as the 21st Commander of the Indonesian Armed Forces |
+| `anies rasyid baswedan` / `anies baswedan` / `anies` | An Indonesian academic activist and politician who serves as the 18th Governor of Jakarta |
+| `arsjad rasjid` | An Indonesian businessman who serves as the Chairman of Kamar Dagang dan Industry Indonesia (KADIN), the Indonesian Chamber of Commerce and Industry |
+| `dedi mulyadi` | An Indonesian politician, a member the Partai Golongan Rakyat (Golkar), Group of Functionaries Party, and a member of Dewan Perwakilan Rakyat (DPR), the House of Representatives, since 2019 |
+| `erick thohir` / `erick` | An Indonesian businessman and politician who serves as the 10th Ministry of State-Owned Enterprises |
+| `ganjar pranowo` / `ganjar` | A member of the Partai Demokrasi Indonesia Perjuangan (PDIP), Indonesian Democratic Party of Struggle, who serves as the 15th Governor of Central Java |
+| `joko widodo` / `jokowi` | An Indonesian businessman, politician and a member of the Partai Demokrasi Indonesia Perjuangan (PDIP), Indonesian Democratic Party of Struggle, who is the 7th President of Indonesia |
+| `la nyalla mahmud mattalitti` / `la nyalla mattalitti` / `la nyalla` | A former chairman of the Persatuan Sepakbola Seluruh Indonesia (PSSI), Indonesian Football Association, and a prominent member of Pemuda Pancasila, an Indonesian paramilitary organization, who serves as the Speaker of Dewan Perwakilan Daerah (DPD), the Regional Representative Council |
+| `moeldoko` | An Indonesian government official, businessman, and retired general who serves as the 3rd Presidential Chief of Staff |
+| `muhaimin iskandar` / `cak imin` | The leader of the Partai Kebangkitan Bangsa (PKB), National Awakening Party, who is serves as Deputy Speaker of Dewan Perwakilan Rakyat (DPR), the House of Representatives, since 2019 |
+| `prabowo subianto` / `prabowo` | The leader of the Partai Gerakan Indonesia Raya (Gerindra), Great Indonesia Movement Party, who serves as the 26th Ministry of Defense |
+| `puan maharani` / `puan` | An Indonesian politican from the Partai Demokrasi Indonesia Perjuangan (PDIP), Indonesian Democratic Party of Struggle,
+who serves as the Speaker of Dewan Perwakilan Rakyat (DPR), the House of Representatives, since 2019 and also the daughter of Megawati Sukarnoputri, the 5th President of Indonesia |
+| `ridwan kamil` / `rk` / `emil` / `kang emil` | An Indonesian architect and politician who serves as the 15th Governor of West Java |
+| `sandiaga salahuddin uno` / `sandiaga uno` / `sandiaga` | An Indonesian businessman, investor and politician who serves as the 13th Minister of Tourism and Creative Economy |
 

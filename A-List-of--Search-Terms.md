@@ -80,7 +80,7 @@ The following search terms are used to collect data from Twitter for our researc
 | `partai garuda` | Non Parliament |  |
 | `partai keadilan dan persatuan` / `pkp` | Non Parliament |  |
 | `partai kebangkitan nusantara` / `pkn` | New Party | |
-| `partai gelora` | New Party |  |
+| `partai gelombang rakyat indonesia` / `gelora` | New Party |  |
 | `partai buruh` | New Party |  |
 | `partai ummat` | New Party |  |
 | `partai republik` | New Party |  |

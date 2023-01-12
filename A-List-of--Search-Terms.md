@@ -52,8 +52,7 @@ The following search terms are used to collect data from Twitter for our researc
 | `moeldoko` | An Indonesian government official, businessman, and retired general who serves as the 3rd Presidential Chief of Staff |
 | `muhaimin iskandar` / `cak imin` | The leader of the Partai Kebangkitan Bangsa (PKB), National Awakening Party, who is serves as Deputy Speaker of Dewan Perwakilan Rakyat (DPR), the House of Representatives, since 2019 |
 | `prabowo subianto` / `prabowo` | The leader of the Partai Gerakan Indonesia Raya (Gerindra), Great Indonesia Movement Party, who serves as the 26th Ministry of Defense |
-| `puan maharani` / `puan` | An Indonesian politican from the Partai Demokrasi Indonesia Perjuangan (PDIP), Indonesian Democratic Party of Struggle,
-who serves as the Speaker of Dewan Perwakilan Rakyat (DPR), the House of Representatives, since 2019 and also the daughter of Megawati Sukarnoputri, the 5th President of Indonesia |
+| `puan maharani` / `puan` | An Indonesian politican from the Partai Demokrasi Indonesia Perjuangan (PDIP), Indonesian Democratic Party of Struggle, who serves as the Speaker of Dewan Perwakilan Rakyat (DPR), the House of Representatives, since 2019 and also the daughter of Megawati Sukarnoputri, the 5th President of Indonesia |
 | `ridwan kamil` / `rk` / `emil` / `kang emil` | An Indonesian architect and politician who serves as the 15th Governor of West Java |
 | `sandiaga salahuddin uno` / `sandiaga uno` / `sandiaga` | An Indonesian businessman, investor and politician who serves as the 13th Minister of Tourism and Creative Economy |
 
